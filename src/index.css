@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+.bg-weather-gradient {
+  background: linear-gradient(
+    20deg,
+    #f382f3 10%,
+    #e88de9 25%,
+    #d998e0 40%,
+    #bf9fe8 55%,
+    #9fcff2 70%,
+    #8feef8 85%,
+    #89f7fe 100%
+  ),
+  radial-gradient(
+    circle at bottom right ,
+    #3e56b6 0%
+    transparent 0%
+
+  );
+  background-blend-mode: screen;
+}
